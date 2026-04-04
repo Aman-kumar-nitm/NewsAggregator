@@ -1,0 +1,98 @@
+.header {
+  position: sticky;
+  top: 0;
+  background: white;
+  z-index: 100;
+  border-bottom: 1px solid #eee;
+}
+
+/* TOP BAR */
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 40px;
+}
+
+/* LOGO */
+.logo {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+/* SEARCH */
+.search-container {
+  display: flex;
+  align-items: center;
+  width: 40%;
+  max-width: 500px;
+
+  padding: 10px 15px;
+  border-radius: 50px;
+  border: 1px solid #ddd;
+  background: white;
+
+  transition: all 0.3s ease;
+}
+
+.search-icon {
+  color: gray;
+  margin-right: 10px;
+}
+
+.search-input {
+  border: none;
+  outline: none;
+  width: 100%;
+}
+
+/* Hover & focus */
+.search-container:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.search-container:focus-within {
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.25);
+}
+
+/* WEATHER */
+.weather {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* NAVBAR */
+.nav {
+  display: flex;
+  gap: 25px;
+  padding: 10px 40px;
+  overflow-x: auto;
+  border-top: 1px solid #f2f2f2;
+}
+
+.nav-item {
+  cursor: pointer;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.nav-item:hover {
+  color: #0078ff;
+}
+
+/* 📱 RESPONSIVE */
+@media (max-width: 768px) {
+  .top-bar {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .search-container {
+    width: 100%;
+  }
+
+  .nav {
+    padding: 10px 20px;
+    gap: 15px;
+  }
+}
